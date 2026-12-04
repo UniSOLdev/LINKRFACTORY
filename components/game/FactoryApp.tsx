@@ -94,6 +94,7 @@ export function FactoryApp() {
               </div>
             </div>
             <div className="flex flex-wrap items-center justify-end gap-2">
+              <a className={buttonClass.tiny} href="https://getlinkr.co/dashboard/factory">Manufacturing</a>
               <button type="button" className={buttonClass.tiny} data-testid="view-toggle" onClick={() => setView((current) => (current === "3d" ? "map" : "3d"))}>
                 {view === "3d" ? "Map" : "3D"}
               </button>
